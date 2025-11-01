@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>cube rule — network aisles + live classifier</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:">
+    <link rel="preload" href="/assets/ALTPicaro-Regular.otf" as="font" type="font/otf" crossorigin>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <h1>cube rule</h1>
+    </header>
+
+    <div class="layout">
+        <!-- LEFT: CLASSIFIER -->
+        <aside class="sidebar">
+            <h2>Classifier</h2>
+            <p class="muted">type a food and press enter (e.g., “popiah”, “onigiri”)</p>
+            <input id="food" placeholder="e.g., popiah" autocomplete="off" />
+            <div id="out" class="out" aria-live="polite"></div>
+
+            <div class="legend">
+                <span class="legend-chip sides-0">0 salad</span>
+                <span class="legend-chip sides-1">1 toast</span>
+                <span class="legend-chip sides-2">2 sandwich</span>
+                <span class="legend-chip sides-3">3 taco</span>
+                <span class="legend-chip sides-4">4 sushi</span>
+                <span class="legend-chip sides-5">5 bread bowl</span>
+                <span class="legend-chip sides-6">6 calzone</span>
+            </div>
+        </aside>
+
+        <!-- RIGHT: NETWORK (aisle-styled) -->
+        <main class="content">
+            <div class="row">
+                <h2>Network Aisles</h2>
+                <button id="relayout" class="ghost">re-layout</button>
+            </div>
+            <div id="network-holder" class="network-holder">
+                <svg id="network-svg" viewBox="0 0 1200 700" role="img" aria-label="network aisles"></svg>
+            </div>
+        </main>
+    </div>
+
+    <script src="./network.js" defer></script>
+    <script src="./app.js" defer></script>
+</body>
+
+</html>

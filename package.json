@@ -1,0 +1,29 @@
+{
+  "name": "thecuberulerules",
+  "version": "1.0.0",
+  "description": "cube rule classifier app (express + static frontend)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/functionditi/thecuberulerules.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/functionditi/thecuberulerules/issues"
+  },
+  "homepage": "https://github.com/functionditi/thecuberulerules#readme",
+  "dependencies": {
+    "@google/genai": "^1.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  }
+}
